@@ -1,0 +1,48 @@
+# Lab Instrument Integration Hub - Backend Dependencies
+# =====================================================
+
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+websockets>=12.0
+
+# Database
+sqlalchemy>=2.0.25
+psycopg2-binary>=2.9.9
+alembic>=1.13.1
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.6
+
+# Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.26.0
+
+# File Parsing
+python-dateutil>=2.8.2
+openpyxl>=3.1.0  # Excel files
+xmltodict>=0.13.0  # XML parsing
+
+# Serial Communication (for real instruments)
+pyserial>=3.5
+
+# Async Support
+asyncio>=3.4.3
+aiofiles>=23.2.0
+
+# Scheduling
+apscheduler>=3.10.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+httpx>=0.26.0
+
+# Development
+python-dotenv>=1.0.0
